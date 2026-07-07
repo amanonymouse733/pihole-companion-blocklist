@@ -1,0 +1,16 @@
+(\.|^)character\.ai$
+(\.|^)chub\.ai$
+(\.|^)janitorai\.com$
+(\.|^)crushon\.ai$
+(\.|^)candy\.ai$
+(\.|^)replika\.(com|ai)$
+(\.|^)kindroid\.ai$
+(\.|^)chai-research\.com$
+(\.|^)chai\.ml$
+(\.|^)talkie-ai\.com$
+(\.|^)polybuzz\.ai$
+(\.|^)spicychat\.ai$
+(\.|^)dreamgen\.com$
+(\.|^)nomi\.ai$
+(\.|^)soulmate\.fm$
+(\.|^)anima\.ai$
